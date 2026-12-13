@@ -1,16 +1,46 @@
-## Hi there 👋
+ Hi there! 👋 Welcome to My GitHub Profile
 
-<!--
-**PixelPetal-arch/PixelPetal-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ 💻 Information Technology Undergraduate | Aspiring Developer
 
-Here are some ideas to get you started:
+I'm an Information Technology undergraduate currently in my 3rd semester, passionate about programming, database systems, and exploring modern technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning new concepts, solving programming problems, and developing my technical skills through practical projects.
+
+---
+
+🎓 About Me
+
+- 🎓 IT Undergraduate – 3rd Semester
+- 💻 Interested in Web Development
+- 🗄️ Exploring Database Management Systems
+- 🌱 Learning new programming concepts and technologies
+- 🚀 Building projects to improve my technical skills
+
+🛠️ Technical Skills & Interests
+
+- Programming: C++
+- Database: DBMS, SQL
+- Core Concepts: Object-Oriented Programming (OOP)
+- Computer Science: Data Structures
+- Tools: Git & GitHub
+
+📚 Currently Learning
+
+- Database Management Systems
+- Programming and Problem Solving
+- Software Development Fundamentals
+- Version Control with Git and GitHub
+
+🎯 My Goals
+
+- Build practical programming projects.
+- Strengthen my technical knowledge.
+- Develop real-world problem-solving skills.
+- Create a strong professional portfolio.
+
+---
+
+🌷 Thank You for Visiting!
+
+Thanks for stopping by my profile. I'm excited to keep learning, growing, and building new things!
+
